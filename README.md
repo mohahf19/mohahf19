@@ -19,6 +19,8 @@ I'm interested in making training and inference of large models faster and cheap
 
 - **[variance-reduction-deep-learning](https://github.com/mohahf19/variance-reduction-deep-learning)**: when SVRG and SAGA help in deep learning, a batch-size study and a clustered SAGA variant.
 - **[arrow-dataset](https://github.com/mohahf19/arrow-dataset)**: a synthetic image dataset for collaborative and federated learning experiments.
+- **[nbody-mpi-cuda](https://github.com/mohahf19/nbody-mpi-cuda)**: parallel N-body simulation in C, with Barnes-Hut on MPI up to 256 processes and a tiled CUDA kernel about 3× faster than the naive one.
+- **[higgs-boson-classification](https://github.com/mohahf19/higgs-boson-classification)**: Higgs boson detection with logistic regression in pure NumPy, 83.9% test accuracy and top 5% on the EPFL course leaderboard (with Nada Alghamdi and Oisín Morrison).
 - **Open source:** merged contributions to [docling](https://github.com/docling-project/docling), [docling-core](https://github.com/docling-project/docling-core) and [marimo](https://github.com/marimo-team/marimo).
 
 Most of my work is in private repositories at QuantCo and MLO.
