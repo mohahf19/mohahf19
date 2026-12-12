@@ -12,8 +12,8 @@ By day I'm a machine learning engineer at **QuantCo** in Zürich. On the researc
 
 | | |
 |---|---|
-| **RanSOM**: randomized second-order momentum | under review, AISTATS 2027 |
-| **HMSFW**: a hybrid-momentum Frank–Wolfe method | under review, AISTATS 2027 |
+| **RanSOM: Second-Order Momentum with Randomized Scaling for Constrained and Unconstrained Optimization** | under review, AISTATS 2027 |
+| **Stochastic Compositional Optimization via Hybrid Momentum Frank–Wolfe** | under review, AISTATS 2027 |
 | **Curriculum learning for LLM pretraining** | MSc thesis, EPFL, with Martin Jaggi |
 | **[Uncovering complementary sets of variants for predicting quantitative phenotypes](https://doi.org/10.1093/bioinformatics/btab803)** | *Bioinformatics*, 2021 · [code](https://github.com/serhan-yilmaz/macarons) |
 
