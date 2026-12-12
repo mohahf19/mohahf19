@@ -1,4 +1,6 @@
-<a href="https://mohahf19.github.io/"><img src="assets/camp.gif" alt="A traveller sits by a campfire next to a resting camel, from mohahf19.github.io" width="600"></a>
+<p align="center">
+  <a href="https://mohahf19.github.io/"><img src="assets/camp.gif" alt="A traveller sits by a campfire next to a resting camel, from mohahf19.github.io" width="100%"></a>
+</p>
 
 ## Mohamad Fakhouri
 
