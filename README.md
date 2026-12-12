@@ -10,12 +10,10 @@ I'm interested in making training and inference of large models faster and cheap
 
 ### Research
 
-| | |
-|---|---|
-| **RanSOM: Second-Order Momentum with Randomized Scaling for Constrained and Unconstrained Optimization** | under review, AISTATS 2027 |
-| **Stochastic Compositional Optimization via Hybrid Momentum Frank–Wolfe** | under review, AISTATS 2027 |
-| **Curriculum learning for LLM pretraining** | MSc thesis, EPFL, with Martin Jaggi |
-| **[Uncovering complementary sets of variants for predicting quantitative phenotypes](https://doi.org/10.1093/bioinformatics/btab803)** | *Bioinformatics*, 2021 · [code](https://github.com/serhan-yilmaz/macarons) |
+- **RanSOM: Second-Order Momentum with Randomized Scaling for Constrained and Unconstrained Optimization**. Under review, AISTATS 2027.
+- **Stochastic Compositional Optimization via Hybrid Momentum Frank–Wolfe**. Under review, AISTATS 2027.
+- **Curriculum learning for LLM pretraining**. MSc thesis, EPFL, with Martin Jaggi.
+- **[Uncovering complementary sets of variants for predicting quantitative phenotypes](https://doi.org/10.1093/bioinformatics/btab803)**. *Bioinformatics*, 2021 · [code](https://github.com/serhan-yilmaz/macarons)
 
 ### Code
 
