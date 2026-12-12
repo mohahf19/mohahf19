@@ -1,3 +1,5 @@
+<a href="https://mohahf19.github.io/"><img src="assets/camp.gif" alt="A traveller sits by a campfire next to a resting camel, from mohahf19.github.io" width="600"></a>
+
 ## Mohamad Fakhouri
 
 Machine learning engineer at [QuantCo](https://www.quantco.com/) in Zürich. I also do optimization research with the [Machine Learning and Optimization Lab (MLO)](https://www.epfl.ch/labs/mlo/) at EPFL, with Martin Jaggi.
@@ -21,4 +23,4 @@ I'm interested in making training and inference of large models faster and cheap
 
 Most of my work is in private repositories at QuantCo and MLO.
 
-[mohahf19.github.io](https://mohahf19.github.io/)
+More at [mohahf19.github.io](https://mohahf19.github.io/).
