@@ -4,7 +4,7 @@
 
 ## Mohamad Fakhouri
 
-Machine learning engineer at [QuantCo](https://www.quantco.com/). I also do optimization research with the [Machine Learning and Optimization Lab (MLO)](https://www.epfl.ch/labs/mlo/) at EPFL, with Martin Jaggi.
+Machine learning engineer at [QuantCo](https://www.quantco.com/). I also do research on optimization for machine learning and efficient LLM training and inference with the [Machine Learning and Optimization Lab (MLO)](https://www.epfl.ch/labs/mlo/) at EPFL, with Martin Jaggi.
 
 I'm interested in making training and inference of large models faster and cheaper, from the optimizer to the system around it.
 
